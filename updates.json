@@ -3,9 +3,9 @@
                    "reddit-lite@tarolg.local":  {
                                                     "updates":  [
                                                                     {
-                                                                        "version":  "0.3.19",
-                                                                        "update_link":  "https://raw.githubusercontent.com/BrTarolg/RedditLite-updates/main/reddit-lite-0.3.19.xpi",
-                                                                        "update_hash":  "sha256:d6ff7809d6bc3f2a0ae8cdfdee8a4364cbce554d0166635804d0dce0b465fce0"
+                                                                        "version":  "0.3.20",
+                                                                        "update_link":  "https://raw.githubusercontent.com/BrTarolg/RedditLite-updates/main/reddit-lite-0.3.20.xpi",
+                                                                        "update_hash":  "sha256:347466c0f64239923997e8727dd206a82fd95be63126d18cdda46b6783dfd07f"
                                                                     }
                                                                 ]
                                                 }
